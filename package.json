@@ -1,15 +1,17 @@
 {
-  "name": "aq-portfolio",
+  "homepage":"https://ShreyasApkaje.github.io/My_Portofolio",
+  "name": "a-portfolio",
   "private": true,
   "version": "0.0.0",
   "type": "module",
   "scripts": {
+    "predeploy":"npm run build",
+     "deploy": "gh-pages -d dist",
     "dev": "vite",
     "build": "vite build",
     "lint": "eslint .",
     "preview": "vite preview",
-    "predeploy": "npm run build",
-    "deploy":"gh-pages -d dist"
+ 
   },
   "dependencies": {
     "@emailjs/browser": "^4.4.1",
